@@ -1,0 +1,67 @@
+# Spec ad for a fictional brand. Not affiliated with any real company.
+name: Wagwell - Joint Chews
+product: "Wagwell joint chews for senior dogs, 60 soft chews, chicken flavour"
+
+style: >
+  3D animated feature-film style, soft subsurface lighting, rounded
+  expressive characters, warm sunny suburban home, rich saturated colours,
+  family movie look, smooth character animation.
+negative_prompt: "text, logo, watermark, photorealistic, scary, sad, injured animal, low quality"
+
+hooks:
+  - id: hook_stairs
+    duration: 2.5
+    prompt: >
+      An old golden retriever cartoon dog with grey muzzle stares up at a
+      staircase, sighs dramatically, ears drooping.
+    camera: low angle from behind the dog
+    caption: "Buddy *hates* the stairs now"
+  - id: hook_ball
+    duration: 2.5
+    prompt: >
+      A red ball bounces past an old cartoon golden retriever lying on a rug;
+      he watches it roll away and does not get up.
+    camera: ground level, static
+    caption: "He used to *chase* this"
+  - id: hook_vet
+    duration: 2.5
+    prompt: >
+      A cartoon golden retriever puppy-eyes the camera with an exaggerated
+      hopeful look, tail wagging slowly, warm living room.
+    camera: slow push-in to his face
+    caption: "Senior dog? *Watch this*"
+
+body:
+  - id: owner
+    duration: 3.0
+    prompt: >
+      A kind cartoon owner kneels and offers a soft round chew to the old
+      golden retriever, who sniffs it curiously and eats it happily.
+    camera: medium shot, gentle push-in
+    caption: "One *chew* a day"
+  - id: montage
+    duration: 3.0
+    prompt: >
+      The cartoon golden retriever trots up the stairs with a proud smile,
+      sunlight from a window, playful bounce in each step.
+    camera: tracking shot alongside the dog
+    caption: "Back to his *old self*"
+  - id: play
+    duration: 3.0
+    prompt: >
+      The cartoon golden retriever leaps to catch a red ball in a sunny
+      garden, ears flying, joyful expression.
+    camera: slow motion, low angle
+    caption: "More *play*, more walks"
+  - id: cta
+    duration: 2.5
+    prompt: >
+      The happy cartoon golden retriever sits next to a simple pastel jar of
+      treats on a wooden floor, wagging his tail.
+    camera: static, centered composition
+    caption: "Try *Wagwell* today"
+
+output:
+  aspects: ["9:16", "4:5"]
+  fps: 30
+  accent_color: "#FFB23F"

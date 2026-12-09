@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/
+.adforge-cache/
+*.part.mp4
+.env
+.DS_Store

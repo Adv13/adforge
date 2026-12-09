@@ -1,0 +1,68 @@
+# Spec ad for a fictional brand. Not affiliated with any real company.
+name: Maison Aurele - Ambre Nocturne
+product: "Ambre Nocturne, eau de parfum, 50 ml, amber glass bottle with a brass cap"
+
+style: >
+  Cinematic luxury commercial, 35mm anamorphic look, shallow depth of field,
+  warm amber and deep navy palette, soft volumetric light, fine film grain,
+  slow elegant motion, photorealistic, high-end fragrance campaign.
+negative_prompt: "text, logo, watermark, subtitles, distorted hands, extra fingers, cartoon, low quality"
+
+hooks:
+  - id: hook_drop
+    duration: 2.5
+    prompt: >
+      Extreme macro of a single drop of amber perfume falling in slow motion
+      and landing on dark velvet, tiny golden light particles burst outward.
+    camera: locked-off macro, slight rack focus
+    caption: "One drop *changes* the night"
+  - id: hook_city
+    duration: 2.5
+    prompt: >
+      A woman in a black silk dress steps out onto a Paris balcony at night,
+      city lights blurred behind her, wind moving her hair, she closes her eyes.
+    camera: slow push-in from behind her shoulder
+    caption: "Wear the *city* at midnight"
+  - id: hook_question
+    duration: 2.5
+    prompt: >
+      Close-up of a man turning his head in a dim candlelit bar, as if he
+      just noticed a scent, warm amber light on his face.
+    camera: shallow focus, slow 20-degree orbit
+    caption: "What is *that* scent?"
+
+body:
+  - id: bottle_reveal
+    duration: 3.0
+    prompt: >
+      Amber glass perfume bottle with a brass cap standing on black marble,
+      a beam of warm light sweeps across it, revealing facets and reflections.
+    camera: slow lateral dolly, left to right
+    caption: "Ambre Nocturne"
+  - id: notes
+    duration: 3.0
+    prompt: >
+      Slow-motion vanilla pods, dark amber resin and smoky incense curling
+      over a black stone surface, warm side light.
+    camera: overhead, slow rotation
+    caption: "Amber, *vanilla*, smoked oud"
+  - id: wear
+    duration: 3.0
+    prompt: >
+      A woman's wrist in soft focus as she sprays perfume, the mist catches
+      golden backlight in the dark.
+    camera: macro, slow push-in
+    caption: "Lasts *until dawn*"
+  - id: cta
+    duration: 3.0
+    prompt: >
+      The amber perfume bottle centered on black velvet, gentle light
+      flicker, minimalist composition with empty space above.
+    camera: static, very slow zoom out
+    caption: "*Discover* Maison Aurele"
+
+output:
+  aspects: ["9:16", "4:5"]
+  fps: 30
+  accent_color: "#E8B04A"
+  # music: assets/track.mp3   # licensed track, looped and loudness-normalised
