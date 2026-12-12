@@ -13,6 +13,35 @@ brief.yaml ──► shot list ──► AI clip generation ──► FFmpeg edi
                               cached, parallel       concat, audio    word pop                     duration, audio
 ```
 
+## Showcase
+
+Spec work for **Memoria**, a fictional brand of crystal Christmas ornaments.
+One finished 30-second ad becomes a full test matrix: hook variants,
+placement formats and languages.
+
+### 5 hooks, 1 body
+
+Only the first 3 seconds change: reveal, emotion, POV, contrast, urgency.
+Each hook keeps the sound of its own shots, then cuts into the same body,
+so the hook is the only variable in an A/B test.
+
+![Memoria: five hook variants on the same body](docs/showcase/memoria_hooks_grid.gif)
+
+### 16:9, 1:1, 9:16
+
+Reframed shot by shot rather than centre-cropped. In vertical and square,
+the end card is rebuilt so that the logo, tagline and product all fit.
+
+![Memoria: the same ad in 16:9, 1:1 and 9:16](docs/showcase/memoria_formats.gif)
+
+### FR / EN / PL
+
+Hook captions and end-card tagline adapted for each language. The
+original French tagline is removed from the frame and re-set in a
+matching serif.
+
+![Memoria: hook and end card in French, English and Polish](docs/showcase/memoria_localisation.gif)
+
 ## Why it exists
 
 Performance creative is a volume game. A brand does not need one beautiful
