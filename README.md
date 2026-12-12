@@ -51,6 +51,17 @@ matching serif.
 
 ![Memoria: hook and end card in French, English and Polish](docs/showcase/memoria_localisation.gif)
 
+### ASMR unboxing
+
+**Lumory**, a fictional brand of holographic Christmas ornaments. Four
+macro shots generated from stills of the original ad (ribbon, tissue,
+glass, hologram). No music: every sound is generated foley, synced to
+the exact frame of each touch.
+
+[![Lumory: ASMR unboxing, click to watch with sound](docs/showcase/lumory_asmr.gif)](docs/showcase/lumory_asmr.mp4)
+
+**[▶ Watch with sound (MP4, 18 s, 9:16)](docs/showcase/lumory_asmr.mp4)**
+
 ## Why it exists
 
 Performance creative is a volume game. A brand does not need one beautiful
