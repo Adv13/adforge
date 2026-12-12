@@ -19,6 +19,15 @@ Spec work for **Memoria**, a fictional brand of crystal Christmas ornaments.
 One finished 30-second ad becomes a full test matrix: hook variants,
 placement formats and languages.
 
+### Pipeline breakdown
+
+Every step from brief to delivery in 50 seconds: brief, generation, edit,
+hooks, formats, then localisation, including an AI-dubbed voice-over.
+
+[![Pipeline breakdown: click to watch the full video](docs/showcase/adforge_breakdown.gif)](docs/showcase/adforge_breakdown.mp4)
+
+**[▶ Watch the full breakdown with sound (MP4, 50 s)](docs/showcase/adforge_breakdown.mp4)**
+
 ### 5 hooks, 1 body
 
 Only the first 3 seconds change: reveal, emotion, POV, contrast, urgency.
